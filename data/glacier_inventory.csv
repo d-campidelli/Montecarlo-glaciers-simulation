@@ -1,0 +1,36 @@
+# Glacier inventory derived from the Randolph Glacier Inventory (RGI 6.0)
+# and World Glacier Monitoring Service (WGMS) records.
+# Columns:
+#   name               - Glacier name
+#   region             - Geographic region
+#   rgi_region         - RGI first-order region code
+#   latitude_deg       - Centroid latitude (degrees, positive = N)
+#   longitude_deg      - Centroid longitude (degrees, positive = E)
+#   mean_elevation_m   - Mean glacier elevation (m a.s.l.)
+#   initial_area_km2   - Glacier area ~2000 CE reference (km²)
+#   initial_volume_km3 - Estimated ice volume ~2000 CE (km³, Farinotti et al. 2019)
+#   melt_factor_mm_d_C - Degree-day melt factor (mm ice °C⁻¹ day⁻¹)
+#   precip_annual_mm   - Mean annual precipitation (mm water equivalent)
+#   temp_baseline_C    - Mean annual air temperature at mean elevation (°C)
+#   accumulation_frac  - Fraction of annual precipitation that accumulates as snow
+name,region,rgi_region,latitude_deg,longitude_deg,mean_elevation_m,initial_area_km2,initial_volume_km3,melt_factor_mm_d_C,precip_annual_mm,temp_baseline_C,accumulation_frac
+Franz Josef,New Zealand,18,-43.49,170.17,1520,32.5,3.0,8.5,5800,-2.1,0.72
+Athabasca,Alaska/W Canada,2,52.19,-117.25,2450,217.6,17.0,6.5,800,-4.0,0.65
+Morteratsch,European Alps,11,46.43,9.92,2800,16.1,1.1,5.8,1400,-6.5,0.80
+Columbia,Alaska,2,61.10,-147.00,900,1010.0,210.0,7.2,3200,-1.0,0.58
+Upsala,Patagonia,17,-49.88,-73.43,900,765.0,58.0,6.0,2000,-0.5,0.60
+Midre Lovenbreen,Svalbard/Jan Mayen,7,78.88,12.05,400,5.5,0.3,4.2,400,-8.5,0.90
+Hintereisferner,European Alps,11,46.80,10.77,3000,8.0,0.6,5.8,1100,-7.0,0.82
+Bering,Alaska,2,60.25,-143.00,600,5000.0,1100.0,7.5,4000,-0.5,0.55
+Siachen,High Mountain Asia,14,35.48,77.07,5400,704.0,156.0,4.5,500,-15.0,0.88
+Gangotri,High Mountain Asia,14,30.93,79.07,5000,143.5,15.0,5.0,800,-12.0,0.85
+Urumqi No.1,High Mountain Asia,13,43.11,86.82,4000,1.65,0.07,6.0,450,-8.0,0.78
+Engabreen,Scandinavia,8,66.66,13.78,1000,38.6,4.0,7.0,2900,-3.0,0.70
+South Cascade,Northwestern US,2,48.36,-121.06,1850,2.2,0.09,6.2,3500,-3.5,0.68
+Austre Broeggerbreen,Svalbard/Jan Mayen,7,78.92,11.83,350,6.1,0.35,4.0,380,-8.2,0.92
+Careser,European Alps,11,46.45,10.70,3100,3.7,0.22,5.5,900,-7.5,0.84
+Devon Ice Cap,Arctic Canada,3,75.28,-82.55,1600,14400.0,4200.0,4.5,200,-18.0,0.95
+Penny Ice Cap,Arctic Canada,3,67.16,-65.69,1500,6000.0,1300.0,5.0,350,-12.0,0.92
+Vatnajokull,Iceland,6,64.50,-17.00,1200,7900.0,2900.0,6.5,2000,-2.0,0.62
+Elbrus,Caucasus,12,43.35,42.45,3500,134.5,12.3,5.0,800,-9.0,0.85
+Kilimanjaro,East Africa,16,-3.07,37.35,5700,1.76,0.05,3.5,600,-14.0,0.95
